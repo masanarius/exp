@@ -1,2 +1,2 @@
 // Update this value when publishing a new experiment version.
-const APP_VERSION = '1.3';
+const APP_VERSION = '1.4';
