@@ -11,6 +11,13 @@ const CONFIG = {
       remaining_ms:'entry.146961322'
     }
   },
+  veins: {
+    seed: 20261125,
+    baseWeights: [0.35, 0.23, 0.18, 0.14, 0.07, 0.03],
+    strength: 3,
+    width: 2.2,
+    peaksPerColor: 3
+  },
   participantCount: 16,
   machinesPerParticipant: 6,
   drawLimit: 96,
