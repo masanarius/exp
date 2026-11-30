@@ -1,1 +1,8 @@
-{"name":"mabp-lab","version":"1.0.0","private":true,"scripts":{"check":"node --check public/config.js && node --check public/app.js"}}
+{
+  "name": "mabp-lab",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "check": "node --check public/config.js && node --check public/app.js"
+  }
+}

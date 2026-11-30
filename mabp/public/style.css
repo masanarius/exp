@@ -12,3 +12,5 @@
 
 /* Six rows preserve the spatial map; narrower screens can scroll sideways. */
 .grid-scroll{overflow-x:auto;overscroll-behavior-x:contain}.grid-scroll .gacha-grid{grid-template-columns:repeat(var(--grid-columns),minmax(55px,1fr));min-width:calc(var(--grid-columns) * 64px - 9px);padding-bottom:8px}
+
+.app-version{text-align:center;color:#758195;font-size:11px;letter-spacing:.05em;margin:22px 0 0}
