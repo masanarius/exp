@@ -14,3 +14,5 @@
 .grid-scroll{overflow-x:auto;overscroll-behavior-x:contain}.grid-scroll .gacha-grid{grid-template-columns:repeat(var(--grid-columns),minmax(55px,1fr));min-width:calc(var(--grid-columns) * 64px - 9px);padding-bottom:8px}
 
 .app-version{text-align:center;color:#758195;font-size:11px;letter-spacing:.05em;margin:22px 0 0}
+
+.grid-scroll{overflow:visible}.grid-scroll .gacha-grid{grid-template-columns:repeat(6,minmax(0,1fr));min-width:0;gap:clamp(4px,1.2vw,9px)}.grid-scroll .gacha-card{min-width:0;padding:10px 2px}.grid-scroll .gacha-card strong{font-size:clamp(15px,4vw,22px)}

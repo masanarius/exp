@@ -4,7 +4,7 @@ const CONFIG = {
     enabled: true,
     actionUrl: 'https://docs.google.com/forms/d/e/1FAIpQLSd2TzVSdfV8qzxPWlmlFi0L0W_-fCMFafKfMCPkCkamby8GFw/formResponse',
     entries: {
-      session_id:'entry.2063314261', player_id:'entry.977636509', player_name:'entry.141825927',
+      session_id:'entry.2063314261', player_id:'entry.977636509',
       action:'entry.2079309152', time_stamp:'entry.807811871', elapsed_ms:'entry.969079689',
       trial:'entry.895223218', machine_id:'entry.439060810', ball_color:'entry.1974181575',
       ball_points:'entry.518989351', total_score:'entry.1046537436', remaining_draws:'entry.2111234037',
